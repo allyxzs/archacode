@@ -9,9 +9,11 @@ public class TypeInfo {
   private final String packageName;
   private final int complexity;
   private final int lineCount;
+  private final String sourcePath;
+  private final int methodCount;
 
   public TypeInfo(String id, String fqcn, String simpleName, String kind,
-      String packageName, int complexity, int lineCount) {
+      String packageName, int complexity, int lineCount, String sourcePath, int methodCount) {
     this.id = id;
     this.fqcn = fqcn;
     this.simpleName = simpleName;
@@ -19,6 +21,8 @@ public class TypeInfo {
     this.packageName = packageName;
     this.complexity = complexity;
     this.lineCount = lineCount;
+    this.sourcePath = sourcePath;
+    this.methodCount = methodCount;
   }
 
   public String getId() { return id; }
@@ -28,4 +32,6 @@ public class TypeInfo {
   public String getPackageName() { return packageName; }
   public int getComplexity() { return complexity; }
   public int getLineCount() { return lineCount; }
+  public String getSourcePath() { return sourcePath; }
+  public int getMethodCount() { return methodCount; }
 }

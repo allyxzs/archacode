@@ -1,8 +1,13 @@
 spring:
+  application:
+    name: archacode-api
   neo4j:
-    uri: bolt://localhost:7687
+    uri: ${NEO4J_URI:bolt://localhost:7687}
     authentication:
-      username: neo4j
-      password: archacode-dev
+      username: ${NEO4J_USERNAME:neo4j}
+      password: ${NEO4J_PASSWORD:archacode-dev}
 server:
-  port: 8080
+  port: ${PORT:8080}
+  error:
+    include-message: never
+    include-stacktrace: never
